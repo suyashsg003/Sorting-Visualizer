@@ -1,13 +1,29 @@
-# React + Vite
+# Sorting Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive web application built with React that visually demonstrates how different sorting algorithms work. It allows users to understand sorting techniques through real-time animations and customizable visualization controls.
 
-Currently, two official plugins are available:
+### Features
+- Visual representation of sorting algorithms.
+- Adjustable array size and animation speed.
+- Interactive sorting controls.
+- Multiple sorting algorithm selections.
+- Color-coded visualization of array elements.
+- Algorithm information and time complexity display.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- Vite
 
-## Expanding the ESLint configuration
+### Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# Sorting-Visualizer" 
+1. Clone the repository.
+2. Install dependencies using `npm install`.
+3. Start the development server using `npm run dev`.
+4. Open the local URL displayed in your terminal.
+
+### Purpose
+This project helps students and developers understand sorting algorithms, their execution process, and their time complexity through interactive visual learning.
