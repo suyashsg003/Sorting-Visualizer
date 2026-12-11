@@ -17,6 +17,7 @@ An interactive web application built with React that visually demonstrates how d
 - CSS3
 - Tailwind CSS
 - Vite
+- Selenium
 
 ### Getting Started
 
